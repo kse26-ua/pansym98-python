@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+
+# solver run outputs (appear in case directories)
+/res
+/fort.*
+/JET.3do
+*.ou
+k32_sweep.log
